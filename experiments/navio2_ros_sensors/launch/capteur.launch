@@ -1,0 +1,19 @@
+<launch>
+
+	<!--node pkg="rosserial_python" name="serial" type="serial_node.py"-->
+		<!--param name="port" value="/dev/ttyACM0"/-->
+	<!--/node-->
+	<node pkg="capteur_package" name="baro" type="node_baro"/>
+	<!--node pkg="capteur_package" name="imu_lsm" type="node_imu_lsm"-->
+	<!-- Publish diagnostics information from low-level MCU outputs --> 
+	<!--node pkg="capteur_package" name="imu_mpu" type="node_imu_mpu"-->
+	<node pkg="capteur_package" name="servo" type="service_r_server"/>
+	<node pkg="capteur_package" name="imu_mpu_quat" type="node_imu_mpu_quat"/>
+	<node pkg="capteur_package" name="imu_lsm_quat" type="node_imu_lsm_quat"/>
+	<node pkg="capteur_package" name="rcin" type="node_rcin"/>
+	<node pkg="capteur_package" name="adc" type="node_adc"/>
+	<node pkg="capteur_package" name="gps" type="node_gps"/>
+	<node pkg="capteur_package" name="led" type="node_led"/>
+ 
+
+</launch>
