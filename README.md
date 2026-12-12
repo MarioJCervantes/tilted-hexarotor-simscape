@@ -2,7 +2,7 @@
 
 Simulation models and experimental software for a hexarotor with tilted motors, which can push sideways without tilting its body. The repository holds the Simscape Multibody model built from the vehicle's CAD, the Simulink flight controllers (PD and adaptive sliding mode, with an extended high-gain observer), and the onboard stack used for the experiments: Raspberry Pi 4 with a Navio2 autopilot board, Simulink-generated ROS nodes and OptiTrack motion capture.
 
-The work was done during my 2023 research stay at **CNRS Heudiasyc** (Université de Technologie de Compiègne, France). I handled the hardware/software integration and the testing; the theory comes from Jorge M. Arizaga's work on this vehicle (see [Credits](#credits)).
+The work was done during my 2023 research stay at **CNRS Heudiasyc** (Université de Technologie de Compiègne, France), where I built integrate Hardware and software and tested everything in this repository. The vehicle model the PID, the adaptive sliding mode controller follow the ICUAS 2019 paper by J. M. Arizaga, H. Castañeda and P. Castillo (see [Credits](#credits)).
 
 <p align="center"><img src="docs/media/hexarotor_simscape.gif" alt="Simscape Multibody animation of the tilted-motor hexarotor" width="760"></p>
 <p align="center"><sub>Simscape Multibody animation of the hexarotor, imported from its CAD assembly (MATLAB R2023b).</sub></p>
@@ -46,10 +46,7 @@ Thrust of one motor-propeller pair measured at 19 rotor speeds (data in `experim
 
 ## Credits
 
-| | Role |
-|---|---|
-| **Mario J. Cervantes** | Hardware/software integration and testing at CNRS Heudiasyc (2023): Simscape Multibody model from CAD, onboard Raspberry Pi 4 + Navio2 stack, Simulink-to-ROS deployment, OptiTrack link, thrust characterization, bench and flight tests. Co-wrote the experimental Simulink models. |
-| **Jorge M. Arizaga** | Theory and control design: tilted-motor hexacopter model, adaptive sliding mode controller, observer. Co-wrote the experimental Simulink models. |
+| **Mario J. Cervantes** | All the 2023 work at CNRS Heudiasyc: Simscape Multibody model from CAD, the experimental Simulink models (with and without payload), onboard Raspberry Pi 4 + Navio2 stack, Simulink-to-ROS deployment, OptiTrack link, thrust characterization, bench and flight tests. |
 
 The model and controller follow:
 J. M. Arizaga, H. Castañeda and P. Castillo, "Adaptive Control for a Tilted-Motors Hexacopter UAS Flying on a Perturbed Environment," *2019 International Conference on Unmanned Aircraft Systems (ICUAS)*, Atlanta, GA, USA, 2019. [Record at Tecnológico de Monterrey](https://research.tec.mx/vivo-tec/display/AcademicArticleSCO_85071833135)
@@ -58,4 +55,4 @@ Third-party code keeps its own license: the Navio2 drivers and AHRS in `experime
 
 ## Rights
 
-© 2023 Mario J. Cervantes and Jorge M. Arizaga. Shared for reading and learning; please ask before reusing it in a product or publication.
+© 2023 Mario J. Cervantes. Shared for reading and learning; please ask before reusing it in a product or publication.
